@@ -45,6 +45,7 @@
 ### Blogs
 
 - [Ahmed Ghazey](https://ahmedghazey.medium.com/) - Seasoned Senior Staff Software Engineer with a proven track record of delivering complex software solutions, managing teams, and providing technical leadership.
+- [Ahmed Saad](https://ahmedevsaad.com/en/blog/) - Freelance web designer and WordPress / WooCommerce developer, writing about WordPress performance, WooCommerce setup, and freelance work.
 - [Mahmoud Salem](https://hashnode.com/@mahsayedsalem) - Software Engineer with experience in building, scaling and maintaining web applications.
 - [Sayed Alesawy](https://sayedalesawy.hashnode.dev/) - Lead Software Engineer, passionate about large-scale server-side applications and distributed systems.
 
