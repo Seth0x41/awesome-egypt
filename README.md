@@ -52,6 +52,7 @@
 
 - [egytech.fyi](https://egytech.fyi/) - Providing Egyptian tech professionals with clear salary data and career insights.
 - [Stack Info](https://stackinfo.me/) - Stack Info allows you to explore and find tech stacks used by more than 300 startups and corporates in EMEA.
+-  [Hackathoniyat](https://hackathoniyat.pages.dev) - Every open hackathon and programming competition in Egypt in one place, sorted by nearest application deadline, with prizes, fees and registration links. Updated daily.
 
 ### YouTube Channels
 
